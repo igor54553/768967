@@ -1,0 +1,216 @@
+/* ===== СПЕЦИФІЧНІ ПРАВИЛА ДЛЯ SAMSUNG INTERNET БРАУЗЕРА ===== */
+/* Додатковий захист від зміни кольорів в Samsung Internet */
+
+/* Глобальний захист для всіх елементів */
+*,
+*::before,
+*::after {
+    /* Samsung Internet Browser specific */
+    -webkit-text-fill-color: inherit !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+}
+
+/* Захист основних елементів */
+html {
+    /* Samsung Internet Browser specific */
+    -webkit-text-size-adjust: 100% !important;
+    -webkit-tap-highlight-color: rgba(255, 127, 80, 0.3) !important;
+    background-color: #1f1f1f !important;
+    color-scheme: light !important;
+}
+
+body {
+    /* Samsung Internet Browser specific */
+    -webkit-text-size-adjust: 100% !important;
+    -webkit-tap-highlight-color: rgba(255, 127, 80, 0.3) !important;
+    background-color: #1f1f1f !important;
+    color: #FFF8DC !important;
+    color-scheme: light !important;
+}
+
+/* Захист тексту від зміни кольорів */
+h1, h2, h3, h4, h5, h6,
+p, span, li, a, label, div, section, article {
+    -webkit-text-fill-color: inherit !important;
+    color: inherit !important;
+}
+
+/* Захист посилань */
+a {
+    -webkit-text-fill-color: #FF7F50 !important;
+    color: #FF7F50 !important;
+}
+
+a:hover {
+    -webkit-text-fill-color: #FFA07A !important;
+    color: #FFA07A !important;
+}
+
+/* Захист кнопок */
+button,
+.btn,
+.btn-primary,
+.btn-gold {
+    -webkit-text-fill-color: #FFF8DC !important;
+    color: #FFF8DC !important;
+    background: linear-gradient(135deg, #FF7F50 0%, #FF6347 100%) !important;
+    -webkit-background-clip: padding-box !important;
+    background-clip: padding-box !important;
+}
+
+/* Захист форм */
+input,
+textarea,
+select {
+    -webkit-text-fill-color: #FFF8DC !important;
+    color: #FFF8DC !important;
+    background-color: rgba(45, 45, 45, 0.8) !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    -webkit-text-fill-color: #D0D0D0 !important;
+    color: #D0D0D0 !important;
+    opacity: 0.7 !important;
+}
+
+/* Захист секцій */
+.section,
+.section-dark {
+    background-color: #2d1b0f !important;
+    color: #FFF8DC !important;
+    -webkit-text-fill-color: #FFF8DC !important;
+}
+
+.hero.section {
+    background: #3a2518 !important;
+}
+
+/* Захист карток */
+.card,
+.course__card,
+.testimonial__card,
+.benefit__item,
+.specialist__card {
+    background: linear-gradient(135deg, rgba(29, 16, 8, 0.95), rgba(20, 10, 5, 0.95)) !important;
+    color: #FFF8DC !important;
+    -webkit-text-fill-color: #FFF8DC !important;
+}
+
+/* Захист хедера та футера */
+.header,
+.mobile-header,
+.footer {
+    background: #000000 !important;
+    color: #FFF8DC !important;
+    -webkit-text-fill-color: #FFF8DC !important;
+}
+
+.footer__col h4 {
+    color: #FF7F50 !important;
+    -webkit-text-fill-color: #FF7F50 !important;
+}
+
+/* Захист модальних вікон */
+.modal,
+.payment-modal__content,
+.success-modal__content {
+    background: rgba(29, 16, 8, 0.98) !important;
+    color: #FFF8DC !important;
+    -webkit-text-fill-color: #FFF8DC !important;
+}
+
+/* Додатковий захист через медіа-запит для Samsung Internet */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+    *,
+    *::before,
+    *::after {
+        color-scheme: light !important;
+        forced-color-adjust: none !important;
+        -webkit-forced-color-adjust: none !important;
+    }
+    
+    html {
+        background-color: #1f1f1f !important;
+        color-scheme: light !important;
+    }
+    
+    body {
+        background-color: #1f1f1f !important;
+        color: #FFF8DC !important;
+        color-scheme: light !important;
+    }
+    
+    .section,
+    .section-dark {
+        background-color: #2d1b0f !important;
+        color: #FFF8DC !important;
+    }
+    
+    .hero.section {
+        background: #3a2518 !important;
+    }
+    
+    h1, h2, h3, h4, h5, h6,
+    p, span, li, a, label {
+        color: #FFF8DC !important;
+        -webkit-text-fill-color: #FFF8DC !important;
+    }
+    
+    a {
+        color: #FF7F50 !important;
+        -webkit-text-fill-color: #FF7F50 !important;
+    }
+    
+    .section__title .accent-text {
+        color: #FF7F50 !important;
+        -webkit-text-fill-color: #FF7F50 !important;
+    }
+    
+    button,
+    .btn,
+    .btn-primary,
+    .btn-gold {
+        background: linear-gradient(135deg, #FF7F50 0%, #FF6347 100%) !important;
+        color: #FFF8DC !important;
+        -webkit-text-fill-color: #FFF8DC !important;
+    }
+    
+    input,
+    textarea,
+    select {
+        background: rgba(45, 45, 45, 0.8) !important;
+        color: #FFF8DC !important;
+        -webkit-text-fill-color: #FFF8DC !important;
+    }
+    
+    .card,
+    .course__card,
+    .testimonial__card,
+    .benefit__item,
+    .specialist__card {
+        background: linear-gradient(135deg, rgba(29, 16, 8, 0.95), rgba(20, 10, 5, 0.95)) !important;
+        color: #FFF8DC !important;
+        -webkit-text-fill-color: #FFF8DC !important;
+    }
+    
+    .header,
+    .mobile-header,
+    .footer {
+        background: #000000 !important;
+        color: #FFF8DC !important;
+        -webkit-text-fill-color: #FFF8DC !important;
+    }
+    
+    .modal,
+    .payment-modal__content,
+    .success-modal__content {
+        background: rgba(29, 16, 8, 0.98) !important;
+        color: #FFF8DC !important;
+        -webkit-text-fill-color: #FFF8DC !important;
+    }
+}
